@@ -1,0 +1,1 @@
+I deployed Friday with a feature flag, a canary, and a rollback plan. Flag: on. Canary: our biggest customer. Rollback: me, all weekend.
